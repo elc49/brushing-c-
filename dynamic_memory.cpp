@@ -15,7 +15,7 @@ void example_1()
     int * p;
     cout << "How many numbers would you like to type? ";
     cin >> i;
-    p = new (nothrow) int[i];
+    p = new (nothrow) int[i]; // nothrow: silently handles bad_alloc exception
     if (p == 0)
         cout << "Error: memory could not be allocated";
     else
